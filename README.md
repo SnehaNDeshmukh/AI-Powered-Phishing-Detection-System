@@ -1,6 +1,3 @@
-Here’s a professional README.md for your project.
-
-````markdown id="j9v3qx"
 # 🛡️ ThreatShield AI — PhishGuard Detection System
 
 An advanced AI-powered phishing email detection platform built using Python, Streamlit, Machine Learning, and NLP.
